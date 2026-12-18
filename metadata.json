@@ -1,0 +1,8 @@
+{
+  "name": "Permit YMB App",
+  "description": "Aplikasi Rekapan Catatan Izin Kerja (K3) tanpa login responden dengan penyimpanan file lokal dan pengiriman langsung ke Google Sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

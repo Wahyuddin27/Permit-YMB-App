@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Permit YMB App</string>
+    <string name="form_header_org">YOOSAN MAJU BERSAMA • K3</string>
+    <string name="form_title">REKAPAN CATATAN IZIN KERJA</string>
+    <string name="form_subtitle_zh">作业许可证记录汇总</string>
+    <string name="splash_header_desc">Yoosan Maju Bersama K3 Header</string>
+    <string name="splash_loading_label">Menyiapkan formulir izin kerja...</string>
+    <string name="top_bar_subtitle">Developed by YMB HSE - Document Control</string>
+    <string name="tab_form">FORM</string>
+    <string name="tab_diagram">DIAGRAM</string>
+    <string name="diagram_copy_chart">Salin diagram</string>
+    <string name="diagram_refresh">Muat ulang</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_toggle_to_dark">Ubah ke tema Gelap</string>
+    <string name="theme_toggle_to_light">Ubah ke tema Terang</string>
+    <string name="update_menu_desc">Cek pembaruan aplikasi</string>
+    <string name="update_dialog_title">Pembaruan Aplikasi</string>
+    <string name="update_check_action">Cek Pembaruan</string>
+</resources>
